@@ -1,30 +1,36 @@
-# Hi, I’m Shoto Morisaki
+[![Github-Badge](https://img.shields.io/badge/--FFFFFF?style=social&logo=github&label=Follow)](https://github.com/morshoto) <img src="https://komarev.com/ghpvc/?username=morshoto" />
 
-I’m a software engineer in Tokyo. I build open-source tools for video editing, AI-assisted development, and machine learning competitions.
+<!-- Statistics and numbers -->
+<div style="text-align: center;">
+  <img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=morshoto">
+</div>
 
-I’m especially interested in how people can check an agent’s work, whether that means previewing a cut or retracing a coding decision.
+### Languages
 
-## What I’m building
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,js,ts,dart,c,cpp,java,haskell" />
+</p>
 
-**[Framekit](https://github.com/morshoto/framekit)** · Video editing with MCP
+### Cloud and Containers
 
-Describe an edit in plain language, preview it locally, then export an MP4 or take the timeline into Final Cut Pro with FCPXML.
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=aws,azure,gcp,docker,kubernetes" />
+</p>
 
-[Try your first edit](https://github.com/morshoto/framekit/blob/main/apps/docs/content/docs/en/your-first-video.mdx) · [Watch the two-second sample](https://morshoto.github.io/framekit/images/first-video-cc0-output.mp4)
+### Frameworks
 
-**[Trace](https://github.com/morshoto/trace)** · A local workspace for reviewing AI coding sessions
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react,nodejs,nextjs,svelte,vue,angular,redux,flask,fastapi,flutter" />
+</p>
 
-Revisit a session, pick out decisions worth discussing, and save questions for your next engineering 1:1.
+### Libraries
 
-## More projects
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv,materialui,jest" />
+</p>
 
-- [kgh](https://github.com/morshoto/kgh) — Preview a Kaggle run from your repository, launch it, and submit the result from the command line.
-- [agenthub](https://github.com/morshoto/agenthub) — Set up cloud instances for multiple agents and connect them to Slack.
+### Databases
 
-## Talks & writing
-
-- [Copilot Fusion](https://github.com/morshoto/copilot-fusion-demo) · Demo for GitHub Universe Recap 2026
-- [Can Qwen Improve Itself on ARC?](https://shotoweb.vercel.app/talks) · Qwen Meetup Tokyo
-- [Qwen4 and the AI Teammate](https://shotoweb.vercel.app/post/qwen4-x-spaces-ai-teammates) · Notes from an X Spaces conversation with Alibaba Cloud Japan
-
-[LinkedIn](https://www.linkedin.com/in/shoto-m/) · [X](https://x.com/jojoto_beatbox)
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb" />
+</p>
